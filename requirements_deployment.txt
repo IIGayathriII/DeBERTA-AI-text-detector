@@ -1,0 +1,43 @@
+# Optional Dependencies for Extended Features
+
+# API & Deployment
+flask==3.0.0
+flask-cors==4.0.0
+gunicorn==21.2.0  # Production WSGI server
+
+# Image/Visualization (optional for evaluate.py)
+matplotlib==3.8.2
+seaborn==0.13.0
+pillow==10.1.0
+
+# Advanced Features
+cloudpickle==2.2.1  # For model serialization
+tqdm==4.66.1  # Progress bars (already in main requirements)
+
+# Performance & Optimization
+onnx==1.15.0  # Model format conversion
+onnxruntime==1.17.0  # ONNX runtime
+peft==0.7.1  # Parameter efficient fine-tuning (already in main)
+
+# Monitoring & Logging
+tensorboard==2.15.1
+wandb==0.16.1  # Weights & Biases integration
+
+# Data & Processing
+openpyxl==3.1.2  # For Excel file support
+pyarrow==14.0.1  # Parquet file support
+pyaml==23.12.0  # YAML support
+
+# Testing (optional)
+pytest==7.4.3
+pytest-cov==4.1.0
+
+# Documentation
+sphinx==7.2.6
+sphinx-rtd-theme==2.0.0
+
+# Code Quality (optional)
+black==23.12.1  # Code formatter
+isort==5.13.2  # Import sorter
+pylint==3.0.3  # Linter
+mypy==1.7.1  # Type checker
